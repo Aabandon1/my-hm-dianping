@@ -1,0 +1,17 @@
+22:56:30.643 INFO  org.springframework.boot.StartupInfoLogger 55 logStarting - Starting HmDianPingApplication on LAPTOP-EKVTLCIV with PID 3076 (D:\RedisCode\hm-dianping\target\classes started by 24520 in D:\RedisCode\hm-dianping)
+22:56:30.666 DEBUG org.springframework.boot.StartupInfoLogger 56 logStarting - Running with Spring Boot v2.3.12.RELEASE, Spring v5.2.15.RELEASE
+22:56:30.668 INFO  org.springframework.boot.SpringApplication 648 logStartupProfileInfo - No active profile set, falling back to default profiles: default
+22:56:33.092 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate 249 multipleStoresDetected - Multiple Spring Data modules found, entering strict repository configuration mode!
+22:56:33.106 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate 127 registerRepositoriesIn - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+22:56:33.191 INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate 187 registerRepositoriesIn - Finished Spring Data repository scanning in 52ms. Found 0 Redis repository interfaces.
+22:56:33.639 INFO  org.springframework.context.annotation.ConfigurationClassEnhancer$BeanMethodInterceptor 323 intercept - @Bean method SwaggerAutoConfiguration.docketBeanFactoryPostProcessor is non-static and returns an object assignable to Spring's BeanFactoryPostProcessor interface. This will result in a failure to process annotations such as @Autowired, @Resource and @PostConstruct within the method's declaring @Configuration class. Add the 'static' modifier to this method to avoid these container lifecycle issues; see @Bean javadoc for complete details.
+22:56:34.733 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer 108 initialize - Tomcat initialized with port(s): 8081 (http)
+22:56:34.771 INFO  org.apache.juli.logging.DirectJDKLog 173 log - Initializing ProtocolHandler ["http-nio-8081"]
+22:56:34.776 INFO  org.apache.juli.logging.DirectJDKLog 173 log - Starting service [Tomcat]
+22:56:34.778 INFO  org.apache.juli.logging.DirectJDKLog 173 log - Starting Servlet engine: [Apache Tomcat/9.0.46]
+22:56:35.139 INFO  org.apache.juli.logging.DirectJDKLog 173 log - Initializing Spring embedded WebApplicationContext
+22:56:35.140 INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext 285 prepareWebApplicationContext - Root WebApplicationContext: initialization completed in 4355 ms
+22:56:40.850 INFO  org.springframework.scheduling.concurrent.ExecutorConfigurationSupport 181 initialize - Initializing ExecutorService 'applicationTaskExecutor'
+22:56:41.186 INFO  org.apache.juli.logging.DirectJDKLog 173 log - Starting ProtocolHandler ["http-nio-8081"]
+22:56:41.230 INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer 220 start - Tomcat started on port(s): 8081 (http) with context path ''
+22:56:42.009 INFO  org.springframework.boot.StartupInfoLogger 61 logStarted - Started HmDianPingApplication in 12.013 seconds (JVM running for 16.729)
